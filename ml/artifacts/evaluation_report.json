@@ -1,0 +1,93 @@
+{
+  "binary_detection": {
+    "threshold": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    },
+    "isolation_forest": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0
+    }
+  },
+  "multiclass_classification": {
+    "macro_precision": 0.8966,
+    "macro_recall": 0.9015,
+    "macro_f1": 0.8966,
+    "confusion_matrix": [
+      [
+        8620,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        140,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        140,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        140,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        185,
+        0,
+        95
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        140,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        48,
+        1,
+        91
+      ]
+    ],
+    "classes": [
+      "NORMAL",
+      "DB_POOL_EXHAUSTION",
+      "CPU_SATURATION",
+      "MEMORY_PRESSURE",
+      "DOWNSTREAM_API_FAILURE",
+      "QUEUE_BACKLOG",
+      "DEPLOYMENT_REGRESSION"
+    ]
+  }
+}
